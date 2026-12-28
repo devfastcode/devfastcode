@@ -1,16 +1,35 @@
-## Hi there 👋
+# Full-Stack & AI Engineering
 
-<!--
-**devfastcode/devfastcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software from product interface to production infrastructure. Across web, mobile, cloud, and applied AI, I've shipped **30+ projects** and worked on everything from native apps and APIs to retrieval systems and model evaluation.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Full-stack products** with React, TypeScript, Next.js, Vue, Laravel, Rails, and FastAPI
+- **AI features** with LLM APIs, retrieval-augmented generation, embeddings, vector search, evaluation, and structured outputs
+- **Mobile apps** for iOS and Android using Swift, Objective-C, Kotlin, and Java
+- **Reliable backends** with REST and GraphQL APIs, PostgreSQL, Redis, background jobs, and cloud services
+- **Delivery pipelines** using Docker, Kubernetes, AWS, GitHub Actions, and automated tests
+
+## Languages
+
+These are self-assessed skill levels, based on depth of professional use. They are a quick guide to my experience, not formal certifications.
+
+| Language | Level |
+| --- | --- |
+| Python | A++ |
+| TypeScript | A++ |
+| JavaScript | A++ |
+| PHP | A+ |
+| Ruby | A+ |
+| SQL | A+ |
+| Java | A+ |
+| Kotlin | A+ |
+| Swift | A+ |
+| Objective-C | A+ |
+| Bash | A |
+| C# | A |
+| Dart | A |
+
+## Current interests
+
+Production AI systems, retrieval quality, developer experience, application performance, and pragmatic architecture.
