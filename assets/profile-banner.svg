@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Full-stack and AI engineering</title>
+  <desc id="desc">A dark gradient banner with connected nodes and the words From interface to intelligence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <circle cx="1094" cy="30" r="180" fill="#6366F1" opacity=".1"/>
+  <circle cx="910" cy="245" r="135" fill="#38BDF8" opacity=".08"/>
+  <path d="M810 174 888 107 977 162 1060 72 M888 107 954 48 M977 162 1090 212 M810 174 872 230" fill="none" stroke="url(#line)" stroke-width="2" opacity=".65"/>
+  <g fill="#38BDF8"><circle cx="810" cy="174" r="7"/><circle cx="888" cy="107" r="7"/><circle cx="954" cy="48" r="7"/><circle cx="872" cy="230" r="7"/></g>
+  <g fill="#A78BFA"><circle cx="977" cy="162" r="7"/><circle cx="1060" cy="72" r="7"/><circle cx="1090" cy="212" r="7"/></g>
+  <rect x="72" y="58" width="160" height="29" rx="14" fill="#2563EB" opacity=".38"/>
+  <text x="88" y="78" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="14" letter-spacing="1.5">BUILD · SHIP · SCALE</text>
+  <text x="72" y="149" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="46" font-weight="700">From interface to intelligence</text>
+  <text x="74" y="196" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="22">Full-stack products · Applied AI · Mobile · Cloud</text>
+  <rect x="72" y="222" width="284" height="3" rx="1" fill="url(#line)"/>
+</svg>
